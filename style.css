@@ -11,6 +11,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1
 header{text-align:center;padding:44px 0 8px}
 header h1{font-family:var(--serif);font-size:34px;letter-spacing:14px;font-weight:600;margin-bottom:6px}
 header p{color:var(--muted);font-size:13px;letter-spacing:3px}
+header p.en-sub{font-size:12px;letter-spacing:1.5px;margin-top:4px;opacity:.85}
 /* clock */
 .clock{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;text-align:center;
   color:var(--muted);font-size:13px;letter-spacing:1px;margin:6px 0 2px}
@@ -137,3 +138,5 @@ details.rule[open] summary::before{content:"−"}
 details.rule .body{padding:0 18px 16px;font-size:13.5px;color:#4a4438}
 details.rule .body p{margin-bottom:8px}
 footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px;letter-spacing:1px}
+footer a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+footer a:hover{color:var(--accent);border-bottom-color:var(--accent)}
